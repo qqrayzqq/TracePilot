@@ -1,0 +1,1 @@
+"""Console dialogue and presentation."""

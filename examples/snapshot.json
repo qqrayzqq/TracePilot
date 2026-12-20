@@ -1,0 +1,19 @@
+{
+  "current_time": "2026-12-19T12:00:00Z",
+  "telemetry": [
+    {"line_id": 74, "last_updated_at": "2026-12-19T11:59:30Z"}
+  ],
+  "production": [
+    {"line_id": 74, "period_start": "2026-12-19T11:57:00Z", "produced_units": 2},
+    {"line_id": 74, "period_start": "2026-12-19T11:58:00Z", "produced_units": 0},
+    {"line_id": 74, "period_start": "2026-12-19T11:59:00Z", "produced_units": 1}
+  ],
+  "events": [
+    {
+      "line_id": 74,
+      "occurred_at": "2026-12-19T11:58:12Z",
+      "code": "SPEED_REDUCED",
+      "message": "Скорость конвейера снижена."
+    }
+  ]
+}
